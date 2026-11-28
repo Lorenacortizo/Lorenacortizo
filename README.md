@@ -10,7 +10,7 @@
 
 Soy estudiante de Matemáticas con un fuerte interés en la ciberseguridad, donde aplico el pensamiento lógico, el análisis riguroso y la resolución de problemas complejos.
 
-Actualmente estoy desarrollando habilidades en programación, sistemas y seguridad informática, con el objetivo de orientarme profesionalmente hacia el ámbito de la ciberseguridad.
+Actualmente estoy desarrollando habilidades en programación, redes, sistemas y seguridad informática, con el objetivo de orientarme profesionalmente hacia el ámbito de la ciberseguridad.
 
 Mi perfil combina disciplina, constancia y mentalidad analítica, desarrolladas tanto en el entorno académico como en el deportivo.
 
@@ -22,8 +22,9 @@ Mi perfil combina disciplina, constancia y mentalidad analítica, desarrolladas 
 - 💻 C++ (nivel inicial–intermedio)
 - 📊 R (nivel inicial–intermedio)
 - 🧮 MATLAB (nivel inicial–intermedio)
+- 🌐 Análisis de tráfico de red (`tcpdump` y Wireshark)
+- 🔍 Investigación y documentación de incidentes de seguridad
 - 🔧 Git & GitHub
-- 💻 Fundamentos de programación
 - 🐧 Linux (en aprendizaje)
 - 📊 Análisis matemático
 - 🧩 Resolución de problemas
@@ -51,11 +52,19 @@ Mi perfil combina disciplina, constancia y mentalidad analítica, desarrolladas 
 
 ## 💻 Proyectos
 
-Actualmente estoy construyendo mis primeros proyectos prácticos para aplicar lo aprendido:
+### 🔐 Ciberseguridad (Casos prácticos y análisis de incidentes)
+- 📡 **[Análisis de tráfico de red (DNS, UDP e ICMP)](projects/network-traffic-analysis/README.md)**  
+  Investigación de un fallo de resolución DNS y puerto inalcanzable mediante captura de paquetes con `tcpdump` e informe técnico de incidente.
 
+- 🛡️ **[Análisis de ataque SYN Flood con Wireshark](projects/syn-flood-wireshark-analysis/README.md)**  
+  Identificación y análisis de una denegación de servicio (`DoS`) sobre un servidor web a partir de registros TCP/HTTP de Wireshark.
+
+- 🚨 **[Compromiso web por fuerza bruta y redirección a malware](projects/brute-force-malware-redirect-analysis/README.md)**  
+  Análisis de tráfico con `tcpdump` tras un acceso no autorizado por fuerza bruta, inyección de JavaScript malicioso y recomendación de controles de mitigación (`2FA`).
+
+### 💻 Programación y Control de Versiones
 - 🔹 Scripts básicos en Python
 - 🔹 Prácticas con Git y control de versiones
-- 🔹 (Próximamente) proyectos enfocados en ciberseguridad
 
 ---
 
